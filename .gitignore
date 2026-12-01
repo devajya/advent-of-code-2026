@@ -1,0 +1,6 @@
+# AoC asks people not to share inputs or puzzle text.
+input.txt
+tests.toml
+__pycache__/
+# elf state (for example, which days are posted)
+.elf/
