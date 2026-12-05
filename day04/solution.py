@@ -25,4 +25,6 @@ def part1(data: str):
 
 
 def part2(data: str):
-    ...
+    barcode = ''.join(data.splitlines())
+    return solve(barcode)
+
